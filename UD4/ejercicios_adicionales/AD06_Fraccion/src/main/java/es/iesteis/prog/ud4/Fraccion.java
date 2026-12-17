@@ -17,7 +17,7 @@ public class Fraccion
     public  Fraccion()
     {
         numerador = 0;
-        denominador = 0;
+        denominador = 12;
     }   
     /**
      * constructor para los objetos de la clase Fraccion
@@ -25,7 +25,7 @@ public class Fraccion
     public Fraccion(int numerador, int denominador)
     {
         
-       
+    this();
     }
 
 
